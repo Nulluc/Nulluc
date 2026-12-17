@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/header.svg" width="760" alt="Nulluc. Building things to understand them. Final-year BSc (Hons) Artificial Intelligence student based in the UK.">
+</p>
 
-<!--
-**Nulluc/Nulluc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Selected projects
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/Nulluc/quarantine-triage-ai"><img src="./assets/quarantine.svg" width="760" alt="Quarantine Triage AI: comparing classifiers on synthetic game-inspired data, recall and decision thresholds. Python and scikit-learn."></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/Nulluc/python-card-game"><img src="./assets/card-game.svg" width="760" alt="Python Card Game: early turn-based prototype exploring game logic and board state. Python, in development."></a>
+</p>
+
+[All public repositories](https://github.com/Nulluc?tab=repositories)
