@@ -13,3 +13,9 @@
 </p>
 
 [All public repositories](https://github.com/Nulluc?tab=repositories)
+
+## Currently exploring
+
+- **Artificial intelligence** - Machine learning and model evaluation.
+- **Software engineering** - Object-oriented programming and software architecture.
+- **Final-year research** - AI-driven personalised learning through performance analysis.
